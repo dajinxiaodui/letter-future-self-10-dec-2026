@@ -9,14 +9,15 @@ import os
 
 LETTER = """Dear Future Me,
 
-Remember the night you sold at 2 a.m. — not because anything had changed, but because the red candles made your stomach drop and you couldn't stand watching? You sold the bottom, then bought it back higher a week later, and that cost you more than the dip ever would have.
+Remember the night you sold at 2 a.m. — not because anything had changed, but because the red candles made your stomach drop and you couldn't watch? You sold the bottom, then bought it back higher, and that cost you more than the dip ever did.
 
 The price was never the enemy. The panic was.
 
-So next time the chart bleeds at 2 a.m., close the app, go to sleep, and let tomorrow's you decide. He can afford to wait. You, tonight, cannot.
+So next time the chart bleeds at 2 a.m., close the app and go to sleep. Let tomorrow's you decide — he can afford to wait. You, tonight, cannot.
 
-Yours,
-Me"""
+Don't make me write this letter twice.
+
+— Me"""
 
 
 def main() -> None:
